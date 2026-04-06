@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inscription</title>
+    <link rel="stylesheet" href="inscription.css">
+</head>
+<body>
+    <h1>Formulaire d'incription NATHAN</h1>
+    <form action="" method="post">
+        <label for="nom">Nom: </label>
+        <input type="text" name="nom" id="nom"><br>
+
+        <label for="prenom">Prenom: </label>
+        <input type="text" name="prenom" id="prenom"><br>
+
+        <label for="adresse">Adresse: </label>
+        <input type="text" name="adresse" id="adresse"><br>
+
+        <label for="ville">Ville:</label>
+        <select name="ville" id="ville">
+            <option value="selectionner une ville">selectionner une ville</option>
+            <option value="Douala">Douala</option>
+            <option value="yaounde">Yaoundé</option>
+            <option value="bertoua">Bertoua</option>
+            <option value="limbe">Limbé</option>
+            <option value="kribi">Kribi</option>
+        </select><br>
+
+        <label for="adresse_email">Adresse e-mail</label>
+        <input type="email" name="email" id="email"><br>
+
+        <label for="sexe">Sexe</label>
+        <input type="radio" name="femme" id="femme"> Femme 
+        <input type="radio" name="homme" id="homme">homme <br>      
+
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age"><br>
+
+        <label for="date_naissance">Date de naissance</label>
+        <input type="date" name="date_naissance" id="date_naissance"><br>
+
+        <h1>niveau de competence</h1>
+
+        <label for="html">HTML</label>
+        <input type="range" name="html" id="html"><br>
+
+        <label for="css">CSS</label>
+        <input type="range" name="css" id="css"><br>
+
+        <label for="javascript">javascript</label>
+        <input type="range" name="javascript" id="javascript"><br>
+
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password"><br>
+
+        <label for="confirm_password">Confirmer le mot de passe</label>
+        <input type="password" name="confirm_password" id="confirm_password"><br>
+
+        <input type="submit" value="s'inscrire">
+    </form>
+</body>
+</html>
